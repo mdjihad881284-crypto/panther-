@@ -1,0 +1,6 @@
+{
+  "name": "CodeCraft",
+  "description": "Full-featured mobile code editor with syntax highlighting, file explorer, search, snippets, live HTML/JS/Markdown preview, and console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
